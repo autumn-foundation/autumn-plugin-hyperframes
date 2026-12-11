@@ -12,6 +12,10 @@ keywords = ["autumn", "hyperframes", "video", "htmx", "plugin"]
 categories = ["web-programming", "multimedia::video"]
 exclude = [".github/", "docs/", "tests/e2e/", "tests/js/", "CLAUDE.md", "clippy.toml"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [dependencies]
 # No default features. The host app selects the Autumn features.
 # `maud` is on because the plugin ships Maud helpers.
