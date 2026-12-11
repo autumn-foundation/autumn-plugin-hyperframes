@@ -32,6 +32,8 @@ Autumn plugin for HyperFrames. Rust crate plus one JS file (`assets/init.js`).
 
 ## Checks
 
+CI runs each gate through `cargo xtask <task>` (`xtask/src/repo.rs`). `cargo xtask list` shows the commands. `cargo xtask ci` runs all CI tasks in order. A new CI step is a task plus one `run: cargo xtask <task>` line. Do not put logic in the YAML.
+
 ```sh
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
